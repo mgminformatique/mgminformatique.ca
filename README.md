@@ -12,13 +12,13 @@ Vous avez un journal d’erreurs à comprendre ou une correction à vérifier? M
 
 [![MGM Agent Admin analyse un exemple de journal de sauvegarde et propose des étapes de vérification.](assets/mgm-agent-admin-fr.webp)](https://mgminformatique.ca/applications/agent-ia/)
 
-[Ouvrir l’application web](https://agent-ia.mgminformatique.ca/) · [Téléchargements Windows](https://github.com/mgminformatique/mgm-agent-public/releases/latest) · [Guide de MGM Work](https://github.com/mgminformatique/mgm-agent-public/blob/main/SHELLAMP.md)
+[Voir la fiche produit](https://mgminformatique.ca/applications/agent-ia/)
 
 ## Nos projets sur GitHub
 
 | Projet | Ce que vous y trouverez |
 | --- | --- |
-| [MGM Agent Admin](https://github.com/mgminformatique/mgm-agent-public) | Documentation, exemples à essayer et versions de notre agent IA. |
+| [MGM Agent Admin](https://mgminformatique.ca/applications/agent-ia/) | Présentation et captures de notre agent IA. |
 | [iPod Photo Recovery](https://github.com/mgminformatique/ipod-photo-recovery) | Outils Python pour récupérer et exporter des photos à partir d’un ancien cache iPod. |
 | [MGM Phone Harness](https://github.com/mgminformatique/mgm-phone-harness-ios-kali) | Outils Rust pour tester un iPhone connecté en USB depuis Kali Linux. |
 

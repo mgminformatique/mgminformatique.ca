@@ -12,13 +12,13 @@ Need to make sense of an error log or check a fix? MGM Agent Admin brings AI cha
 
 [![MGM Agent Admin reviews a sample backup log and suggests steps to verify the issue.](assets/mgm-agent-admin-en.webp)](https://mgminformatique.ca/en/applications/agent-ia/)
 
-[Open the web app](https://agent-ia.mgminformatique.ca/) · [Windows downloads](https://github.com/mgminformatique/mgm-agent-public/releases/latest) · [MGM Work guide](https://github.com/mgminformatique/mgm-agent-public/blob/main/SHELLAMP.md)
+[View the product page](https://mgminformatique.ca/en/applications/agent-ia/)
 
 ## Our GitHub projects
 
 | Project | What you’ll find |
 | --- | --- |
-| [MGM Agent Admin](https://github.com/mgminformatique/mgm-agent-public) | Documentation, examples to try and releases for our AI agent. |
+| [MGM Agent Admin](https://mgminformatique.ca/en/applications/agent-ia/) | Overview and screenshots of our AI agent. |
 | [iPod Photo Recovery](https://github.com/mgminformatique/ipod-photo-recovery) | Python tools to recover and export photos from a legacy iPod photo cache. |
 | [MGM Phone Harness](https://github.com/mgminformatique/mgm-phone-harness-ios-kali) | Rust tools for testing a USB-connected iPhone from Kali Linux. |
 
