@@ -32,4 +32,4 @@ Need to make sense of an error log or check a fix? MGM Agent Admin brings AI cha
 
 Have an integration idea, a project question or feedback after trying one of our tools? Join the [GitHub discussions](https://github.com/mgminformatique/mgminformatique.ca/discussions).
 
-For service inquiries or partnerships, use the [contact form](https://mgminformatique.ca/en/contact/) or email [info@mgminformatique.ca](mailto:info@mgminformatique.ca). You can also [follow MGM Informatique on GitHub](https://github.com/mgminformatique).
+For service inquiries or partnerships, use the [contact form](https://mgminformatique.ca/en/contact/). You can also [follow MGM Informatique on GitHub](https://github.com/mgminformatique).

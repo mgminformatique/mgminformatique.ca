@@ -32,4 +32,4 @@ Vous avez un journal d’erreurs à comprendre ou une correction à vérifier? M
 
 Une idée d’intégration, une question sur un projet ou un retour après un essai? Venez en parler dans les [discussions GitHub](https://github.com/mgminformatique/mgminformatique.ca/discussions).
 
-Pour une demande de service ou un partenariat, utilisez le [formulaire de contact](https://mgminformatique.ca/contact/) ou écrivez à [info@mgminformatique.ca](mailto:info@mgminformatique.ca). Vous pouvez aussi [suivre MGM Informatique sur GitHub](https://github.com/mgminformatique).
+Pour une demande de service ou un partenariat, utilisez le [formulaire de contact](https://mgminformatique.ca/contact/). Vous pouvez aussi [suivre MGM Informatique sur GitHub](https://github.com/mgminformatique).
